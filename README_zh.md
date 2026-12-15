@@ -6,7 +6,11 @@
   <a href="./README.md">English</a> | <strong>简体中文</strong>
 </p>
 
-<a href="https://huggingface.co/collections/WisdomShell/cdbflow"><img alt="Hugging Face 数据集合" src="https://img.shields.io/badge/Hugging%20Face-Dataset%20Collection-FFD21E?logo=huggingface&logoColor=black" /></a>
+<a href="https://arxiv.org/abs/2612.17886"><img alt="论文 · arXiv" src="https://img.shields.io/badge/Paper-arXiv-b31b1b?logo=arxiv&logoColor=white" /></a>
+<a href="https://huggingface.co/collections/WisdomShell/cdbflow"><img alt="Hugging Face 数据集合集" src="https://img.shields.io/badge/HuggingFace-Collection-FFD21E?logo=huggingface&logoColor=black" /></a>
+<a href="#overview"><img alt="中文数据库问答" src="https://img.shields.io/badge/Task-智能问数-purple.svg" /></a>
+
+<strong>arXiv:2612.17886</strong> · <a href="https://arxiv.org/pdf/2612.17886">论文全文（PDF）</a>
 
 <a href="https://deepblue666.github.io/">Bo Li</a>、Mingda Wang、Shikun Zhang、Wei Ye
 
